@@ -2,7 +2,7 @@
 
 set -euo pipefail
 
-LLVM_VERSION="2026-11-29"
+LLVM_VERSION="2026-11-30"
 
 rm -rf build
 mkdir build
